@@ -1,5 +1,5 @@
 # MMM-network-signal-v2
-Update to the MMM-network-signal module for MagicMirror2. Displays the IP address under the icon shown on-screen.
+My update to the MMM-network-signal module for MagicMirror2. Displays the IP address under the icon shown on-screen.
 
 Instructions:
 1. Install MMM-network-signal as per original instructions in (https://github.com/PoOwAa/MMM-network-signal).
